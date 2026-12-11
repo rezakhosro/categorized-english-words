@@ -138,9 +138,9 @@ Please ensure any contributions maintain the dataset’s academic and linguistic
 
 ## License
 
-**MIT License** — Free for commercial, academic, and personal use.
-
----
+**CC BY 4.0** (Creative Commons Attribution 4.0) — free to use, share and adapt, including commercially, **with credit**:
+"Khosro Reza — Farazheh (farazheh.com)" and a link to this repository. Full text: [LICENSE](LICENSE).
+(Versions published before 2026-12-11 were under the MIT licence.)
 
 ## Citation
 
